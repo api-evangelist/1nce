@@ -105,7 +105,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [1Nce Agentic Access](https://apis.io/agentic-access/1nce/1nce-agentic-access/)
+- [1NCE Agentic Access](https://apis.io/agentic-access/1nce/1nce-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -161,27 +161,28 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [1Nce Authentication](https://apis.io/security/1nce/1nce-authentication/)
-- [1Nce Domain Security](https://apis.io/security/1nce/1nce-domain-security/)
-- [1Nce Vulnerability Disclosure](https://apis.io/security/1nce/1nce-vulnerability-disclosure/)
+- [1NCE Authentication](https://apis.io/security/1nce/1nce-authentication/)
+- [1NCE Domain Security](https://apis.io/security/1nce/1nce-domain-security/)
+- [1NCE Vulnerability Disclosure](https://apis.io/security/1nce/1nce-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [1Nce Plans Pricing](https://apis.io/plans/1nce/1nce-plans-pricing/)
+- [1NCE Plans Pricing](https://apis.io/plans/1nce/1nce-plans-pricing/)
+- [1NCE Price Estimates](https://apis.io/plans/1nce/1nce-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [1Nce Rate Limits](https://apis.io/rate-limits/1nce/1nce-rate-limits/)
+- [1NCE Rate Limits](https://apis.io/rate-limits/1nce/1nce-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [1Nce Finops](https://apis.io/finops/1nce/1nce-finops/)
+- [1NCE Finops](https://apis.io/finops/1nce/1nce-finops/)
 
 ## Where to find this API
 
@@ -197,18 +198,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 46.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 48.9** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 67.0 |
+| Contract quality | 71.2 |
 | Contract governance | 9.8 |
-| Operational transparency | 15.8 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 48.8 |
-| Access clarity | 50.0 |
+| Access clarity | 59.6 |
 
-**Agent readiness 22.6** — agent-aware
+**Agent readiness 28.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -218,7 +219,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -233,6 +234,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
 
 **Regulatory alignment 25.8** — Telecommunications
 
