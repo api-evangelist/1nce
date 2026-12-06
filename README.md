@@ -101,6 +101,12 @@ Everything profiled for 1NCE is published on APIs.io rather than in this reposit
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [1Nce Webhooks](https://apis.io/asyncapis/1nce/1nce-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -151,11 +157,12 @@ Postman and Open Collection request collections.
 - [Authorization Administration Logs SIM Usage API](https://apis.io/collections/1nce/open-1nce-sim-usage-api/)
 - …and 27 more published on APIs.io
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [1NCE — jsonschema rules](https://apis.io/rules/1nce/1nce-jsonschema-spectral-rules/)
+- [1NCE API Rules](https://apis.io/rules/1nce/1nce-rules/)
 
 #### Security (3)
 
@@ -190,7 +197,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.1nce.com/)
 - [Documentation](https://help.1nce.com/docs/)
-- [Getting started](https://help.1nce.com/starting-guide/docs/api-general-information)
+- [Getting started](https://help.1nce.com/docs/connectivity-services/connectivity-services-data-services/data-services-apn)
+- [Pricing](https://www.1nce.com/en-us/1nce-connect/pricing)
+- [Support](https://www.1nce.com/en-us/support)
 - [Blog](https://www.1nce.com/en-us/resources/news/blog)
 - [Terms of service](https://www.1nce.com/en-us/legal/terms-and-conditions)
 - [Privacy policy](https://www.1nce.com/en-us/legal/privacy-policy)
@@ -198,18 +207,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 48.9** — developing · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 46.1** — developing · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 71.2 |
+| Contract quality | 67.0 |
 | Contract governance | 9.8 |
-| Operational transparency | 14.3 |
+| Operational transparency | 15.8 |
 | Developer ergonomics | 48.8 |
-| Access clarity | 59.6 |
+| Access clarity | 50.0 |
 
-**Agent readiness 28.0** — agent-aware
+**Agent readiness 22.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -219,7 +228,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | verified |
+| Error Semantics | — |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -234,10 +243,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | — |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | yes |
 
 **Regulatory alignment 25.8** — Telecommunications
 
